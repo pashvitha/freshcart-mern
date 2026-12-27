@@ -1,25 +1,18 @@
-import logo from './logo.svg';
-import './App.css';
-
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+import { BrowserRouter,Routes,Route,Navigate } from "react-router-dom";
+import Shop from "./pages/shop";
+import Cart from "./pages/cart";
+import Navbar from "./components/navbar";
+const App=()=>{
+    return(
+        <BrowserRouter>
+        <Navbar />
+        <Routes>
+            <Route path="/" element={<Navigate to="/shop"/>}></Route>
+            <Route path="/shop" element={<Shop />}></Route>
+            <Route path="/cart" element={<Cart />}></Route>
+            <Route path="*" element={<h1>404 not found</h1>}></Route>
+        </Routes>
+        </BrowserRouter>
+    )
 }
-
 export default App;

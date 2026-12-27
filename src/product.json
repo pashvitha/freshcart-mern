@@ -1,0 +1,60 @@
+
+[
+    {
+        "name":"freshapple",
+        "category":"fruits",
+        "price":120,
+        "stock":20,
+        "image":"a.jpg"
+    } ,
+     {
+        "name":"banana",
+        "category":"fruits",
+        "price":120,
+        "stock":20,
+        "image":"b.jpg"
+    },
+
+     {
+        "name":"orange",
+        "category":"fruits",
+        "price":120,
+        "stock":20,
+        "image":"a.jpg"
+    },
+     {
+        "name":"mangos",
+        "category":"fruits",
+        "price":120,
+        "stock":20,
+        "image":"b.jpg"
+    },
+     {
+        "name":"freshmilk",
+        "category":"fruits",
+        "price":120,
+        "stock":20,
+        "image":"a.jpg"
+    },
+    {
+        "name":"freshmilk",
+        "category":"fruits",
+        "price":120,
+        "stock":20,
+        "image":"a.jpg"
+    },
+    {
+        "name":"freshmilk",
+        "category":"fruits",
+        "price":120,
+        "stock":20,
+        "image":"a.jpg"
+    }
+    ,{
+        "name":"freshmilk",
+        "category":"fruits",
+        "price":120,
+        "stock":20,
+        "image":"a.jpg"
+    }
+]

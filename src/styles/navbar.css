@@ -1,0 +1,66 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 16px 40px;
+    border-bottom: 1px solid gray;
+}
+
+
+.navbar .logo{
+    color: green;
+    font-size:x-large;
+    font-weight: 600;
+}
+.navbar a{ 
+    text-decoration: none;
+    color: gray;
+    font-size: 16px;
+
+}
+
+
+.navbar a:active{
+    color: green;
+    font-weight:700;
+}
+
+.navbar a:hover{
+    color: red;
+    text-decoration: underline;
+}
+
+/* responsive */
+
+/* tablet */
+
+@media(max-width:768px){
+    .navbar{
+        padding: 14px 24px;
+    }
+
+    .navbar .logo{
+        font-size: 22px;
+    }
+
+    .navbar a{
+        font-size: 13px;
+    }
+}
+
+@media(max-width:480px){
+    .navbar{
+        padding: 12px 16px;
+        gap:12px;
+    }
+
+    .navbar .logo{
+        font-size:19px
+    }
+
+    .navbar a{
+        font-size: 12px;
+    }
+}
+
